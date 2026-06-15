@@ -1,0 +1,6 @@
+{
+  "name": "JastipGO",
+  "description": "Platform Jasa Titip (Jastip) internasional tepercaya, mudah, dan transparan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
